@@ -41,6 +41,7 @@ def play_terbilang(angka):
             "sembilan": "resources/sound/sembilan.mp3",
             "sepuluh": "resources/sound/sepuluh.mp3",
             "sebelas": "resources/sound/sebelas.mp3",
+            "belas": "resources/sound/belas.mp3",
             "puluh": "resources/sound/puluh.mp3",
         }
 

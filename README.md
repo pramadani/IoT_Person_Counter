@@ -47,7 +47,3 @@ python util/dummy_sensor.py
 1. Set `ssid`, `password`, and `ip` in `sensor.py`. `ip` is the address of the computer that runs the dashboard.
 2. Copy `sensor.py` to the board, along with a BME280 driver saved as `bme280.py`. The one in [Microdot_Note_App](https://github.com/pramadani/Microdot_Note_App/blob/main/lib/bme280.py) works with this class name.
 3. Allow the board to reach port 65432 on the computer.
-
-## Known issue
-
-The voice skips the word "belas", so it reads 12 to 19 as 2 to 9. The recording is in `resources/sound`, but `sound.py` doesn't use it yet.
